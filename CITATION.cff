@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the PhiUSIIL dataset and the repository release."
+title: "Phishing URL Detection with Classical Machine Learning"
+version: 1.0.0
+authors:
+  - family-names: "Name"
+    given-names: "Your"
+date-released: 2026-12-22
+license: MIT

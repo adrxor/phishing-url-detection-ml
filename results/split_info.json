@@ -1,0 +1,16 @@
+{
+  "random_state": 42,
+  "test_size": 0.2,
+  "train_rows": 188636,
+  "test_rows": 47159,
+  "train_class_counts_phishing_positive": {
+    "0": 107880,
+    "1": 80756
+  },
+  "test_class_counts_phishing_positive": {
+    "0": 26970,
+    "1": 20189
+  },
+  "positive_class": "phishing",
+  "split_type": "stratified random hold-out; not domain-disjoint or time-based"
+}

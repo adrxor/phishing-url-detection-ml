@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phishing-url-detection-ml"
+version = "1.0.0"
+description = "Classical machine-learning experiments for phishing URL detection using PhiUSIIL"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Your Name"}]
+dependencies = [
+  "numpy>=1.26,<3.0",
+  "pandas>=2.1,<3.0",
+  "scikit-learn>=1.4,<2.0",
+  "matplotlib>=3.8,<4.0",
+  "joblib>=1.3,<2.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
